@@ -1,5 +1,63 @@
 [
   {
+    "company": "台灣福雷電子",
+    "date": "2026-12-04",
+    "city": "",
+    "district": "",
+    "amount": 0,
+    "stage": "官方投資/擴產公告",
+    "industry": "",
+    "explicit": [
+      "自動化設備"
+    ],
+    "explicit_evidence": {
+      "自動化設備": [
+        "自動化設備"
+      ]
+    },
+    "inferred": [],
+    "contact": "公司名稱已識別｜公開聯絡資料可再補",
+    "source": "https://investtaiwan.nat.gov.tw/threeMajorNewsPage11351436cht?lang=cht&newsNum=11351436",
+    "source_type": "投資臺灣三大方案｜自動抓取",
+    "score": 84,
+    "id": "f5fbbd01081cd190",
+    "auto": true
+  },
+  {
+    "company": "鎧暘科技股份有限公司",
+    "date": "2026-11-24",
+    "city": "台南",
+    "district": "科技工業區",
+    "amount": 11.5,
+    "stage": "已落成/完工｜地方政府公開",
+    "industry": "地方建廠/擴產早期訊號",
+    "explicit": [
+      "智慧倉儲",
+      "自動化設備"
+    ],
+    "explicit_evidence": {
+      "智慧倉儲": [
+        "智慧倉儲"
+      ],
+      "自動化設備": [
+        "智慧化產線"
+      ]
+    },
+    "inferred": [
+      "消防/弱電",
+      "冰水主機/空調",
+      "智慧倉儲"
+    ],
+    "contact": "公司名稱已識別｜可再接公開公司聯絡資料",
+    "source": "https://economic.tainan.gov.tw/News_Content.aspx?n=5140&s=8848414",
+    "source_type": "臺南市經發局｜投資/建廠新聞",
+    "score": 81,
+    "id": "5a0b071ca31dc31b",
+    "auto": true,
+    "local_source": true,
+    "title": "鎧暘科技投資11.5億元臺南新廠竣工 厚植半導體關鍵材料自主研發實力"
+  },
+  {
     "company": "同興實業",
     "date": "2026-11-05",
     "city": "",
@@ -189,12 +247,12 @@
     "company_email": "FIN@chipmos.com",
     "company_address": "新竹科學園區新竹縣研發一路一號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2014-04-11",
     "demand_pull": true,
     "demand_pull_grade": "AUTO",
     "demand_pull_basis": "AUTO_OFFICIAL_CAUSAL_V1",
-    "demand_pull_checked_at": "2026-11-15T14:51:26+08:00",
+    "demand_pull_checked_at": "2026-12-08T19:04:29+08:00",
     "demand_pull_demand_term": "因應市場需求",
     "demand_pull_action_term": "新廠"
   },
@@ -308,7 +366,7 @@
     "company_email": "investor@cheer-time.com.tw",
     "company_address": "新北市新莊區瓊林南路305巷2號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2009-12-31"
   },
   {
@@ -345,12 +403,12 @@
     "company_email": "public@waferworks.com",
     "company_address": "No.100, Longyuan 1 st Rd., Longtan Science Park,Taoyuan,32542,Taiwan R.O.C.",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2002-05-16",
     "demand_pull": true,
     "demand_pull_grade": "FWD",
     "demand_pull_basis": "RESEARCH_DEFINITION_FORWARD_ONLY_V1",
-    "demand_pull_checked_at": "2026-11-15T14:51:26+08:00"
+    "demand_pull_checked_at": "2026-12-08T19:04:29+08:00"
   },
   {
     "company": "中鋼鋁業",
@@ -449,7 +507,7 @@
     "company_email": "ir@daxinmat.com",
     "company_address": "臺中市西屯區科園一路15號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2012-07-16"
   },
   {
@@ -661,7 +719,7 @@
     "company_email": "sam_hsieh@farcent.com.tw",
     "company_address": "台北市大同區承德路三段230號13樓",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2001-09-17"
   },
   {
@@ -819,12 +877,12 @@
     "company_email": "ado@adotek.com.tw",
     "company_address": "NO.858,GUANGFU RDBADE CITY , TAOYUAN COUNTY, TAIWAN",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2007-11-29",
     "demand_pull": true,
     "demand_pull_grade": "A",
     "demand_pull_basis": "RESEARCH_VALIDATED_V1",
-    "demand_pull_checked_at": "2026-11-15T14:51:26+08:00"
+    "demand_pull_checked_at": "2026-12-08T19:04:29+08:00"
   },
   {
     "company": "永進興不銹鋼",
@@ -1151,7 +1209,7 @@
     "company_email": "spokesperson@wistron.com",
     "company_address": "新竹縣竹北市智慧路1號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2003-08-19"
   },
   {
@@ -1213,7 +1271,7 @@
     "company_email": "gilbert_wu@kaori.com.tw",
     "company_address": "桃園市中壢區吉林北路5-2號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2014-02-14"
   },
   {
@@ -1245,7 +1303,7 @@
     "company_email": "0",
     "company_address": "高雄市楠梓區創意南路68號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2021-01-20"
   },
   {
@@ -1403,12 +1461,12 @@
     "company_email": "Investors@ardentec.com",
     "company_address": "No.3, Gongye 3rd Rd., Shengli Vil.,Hukou Township,Hsinchu County 303, Taiwan",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2005-01-05",
     "demand_pull": true,
     "demand_pull_grade": "A",
     "demand_pull_basis": "RESEARCH_VALIDATED_V1",
-    "demand_pull_checked_at": "2026-11-15T14:51:26+08:00"
+    "demand_pull_checked_at": "2026-12-08T19:04:29+08:00"
   },
   {
     "company": "富統食品",
@@ -1476,7 +1534,7 @@
     "company_email": "ir@aemc.com.tw",
     "company_address": "No.455, Sinhe Rd.Longtan, Taoyuan Taiwan",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2025-01-17",
     "demand_pull_suppressed_reason": "RESEARCH_REJECTED_PRIOR_STUDY_V1"
   },
@@ -1565,7 +1623,7 @@
     "company_email": "1005670@sakura.com.tw",
     "company_address": "台中市大雅區雅潭路4段436號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "1992-07-16"
   },
   {
@@ -1834,7 +1892,7 @@
     "company_email": "investor@synbiotech.com.tw",
     "company_address": "NO.82,Beiling 6th Rd.,Luzhu Dist.,Kaohsiung City821,Taiwan",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2025-05-27"
   },
   {
@@ -1920,7 +1978,7 @@
     "company_email": "ir@msscorps.com",
     "company_address": "新竹市埔頂路27號1樓",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2022-08-31"
   },
   {
@@ -2139,7 +2197,7 @@
     "company_email": "GWCIR@sas-globalwafers.com",
     "company_address": "No. 8. Industrial East Road 2, Hsinchu Science Park, Taiwan, R.O.C.Taiwan R.O.C",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2015-09-25"
   },
   {
@@ -2246,7 +2304,7 @@
     "company_email": "grace@program.com.tw",
     "company_address": "台中市西屯區市政路402號6樓之2",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2025-07-29"
   },
   {
@@ -2280,12 +2338,12 @@
     "company_email": "lpi@lingsen.com.tw",
     "company_address": "台中市潭子區南二路五之一號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "1998-04-10",
     "demand_pull": true,
     "demand_pull_grade": "A",
     "demand_pull_basis": "RESEARCH_VALIDATED_V1",
-    "demand_pull_checked_at": "2026-11-15T14:51:26+08:00"
+    "demand_pull_checked_at": "2026-12-08T19:04:29+08:00"
   },
   {
     "company": "鴻勁精密",
@@ -2330,14 +2388,8 @@
     "company_email": "ir@honprec.com",
     "company_address": "臺中市大雅區中清路三段758巷11號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
-    "listing_date_at_check": "2025-11-27",
-    "demand_pull": true,
-    "demand_pull_grade": "AUTO",
-    "demand_pull_basis": "AUTO_OFFICIAL_CAUSAL_V1",
-    "demand_pull_checked_at": "2026-11-15T14:51:26+08:00",
-    "demand_pull_demand_term": "訂單需求",
-    "demand_pull_action_term": "新建廠房"
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
+    "listing_date_at_check": "2025-11-27"
   },
   {
     "company": "華旭先進",
@@ -2447,12 +2499,12 @@
     "company_email": "ir@kinik.com.tw",
     "company_address": "新北市鶯歌區中山路64號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2005-01-31",
     "demand_pull": true,
     "demand_pull_grade": "AUTO",
     "demand_pull_basis": "AUTO_OFFICIAL_CAUSAL_V1",
-    "demand_pull_checked_at": "2026-11-15T14:51:26+08:00",
+    "demand_pull_checked_at": "2026-12-08T19:04:29+08:00",
     "demand_pull_demand_term": "市場需求",
     "demand_pull_action_term": "增設產線"
   },
@@ -2676,7 +2728,7 @@
     "company_email": "ytho@qualipoly.com.tw",
     "company_address": "高雄市永安區維新里永工五路2號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2012-08-15"
   },
   {
@@ -2790,7 +2842,7 @@
     "company_email": "investor@hopax.com.tw",
     "company_address": "No. 28, Hua Dong Rd., Chaoliao VillageDaliao Dist., Kaohsiung City, Taiwan",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2004-04-12",
     "demand_pull_suppressed_reason": "NEAR_RESEARCH_EVENT_DUPLICATE:2026-03-19:A:4D"
   },
@@ -2854,7 +2906,7 @@
     "company_email": "chpt@chpt.com",
     "company_address": "15 Gongye 3rd Road, Pingjhen Dist,Taoyuan City 324, Taiwan, R.O.C",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2016-03-24"
   },
   {
@@ -2889,12 +2941,12 @@
     "company_email": "investor@hopax.com.tw",
     "company_address": "No. 28, Hua Dong Rd., Chaoliao VillageDaliao Dist., Kaohsiung City, Taiwan",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2004-04-12",
     "demand_pull": true,
     "demand_pull_grade": "A",
     "demand_pull_basis": "RESEARCH_VALIDATED_V1",
-    "demand_pull_checked_at": "2026-11-15T14:51:26+08:00"
+    "demand_pull_checked_at": "2026-12-08T19:04:29+08:00"
   },
   {
     "company": "宏驎",
@@ -3193,7 +3245,7 @@
     "company_email": "invest@pti.com.tw",
     "company_address": "新竹縣湖口鄉新竹工業區大同路10號",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2004-11-08"
   },
   {
@@ -3324,7 +3376,7 @@
     "company_email": "invest@tw.uneec.com",
     "company_address": "台北市內湖區民權東路六段27號2~6F",
     "contact_source": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2002-09-16",
     "demand_pull_suppressed_reason": "RESEARCH_REJECTED_PRIOR_STUDY_V1"
   },
@@ -3405,12 +3457,12 @@
     "company_email": "info@mechema.com",
     "company_address": "No. 1, TA-TUNG 1st. RD., KUNG-YING DISTRICT, TAO-YUAN CITY, TAIWAN",
     "contact_source": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
-    "contact_verified_at": "2026-11-15T14:51:20+08:00",
+    "contact_verified_at": "2026-12-08T19:04:24+08:00",
     "listing_date_at_check": "2001-03-09",
     "demand_pull": true,
     "demand_pull_grade": "A",
     "demand_pull_basis": "RESEARCH_VALIDATED_V1",
-    "demand_pull_checked_at": "2026-11-15T14:51:26+08:00"
+    "demand_pull_checked_at": "2026-12-08T19:04:29+08:00"
   },
   {
     "company": "友證",

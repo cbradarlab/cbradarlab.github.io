@@ -1,22 +1,22 @@
 {
   "version": "OPPORTUNITY_ACTIONABILITY_AUDIT_V1_2_ENRICHED_ROUTE_FIELDS",
-  "generated_at": "2026-11-15T14:52:42+08:00",
-  "events": 114,
+  "generated_at": "2026-12-08T19:05:47+08:00",
+  "events": 116,
   "source_status": "PASS_MULTI_SOURCE_LIVE_REFRESH_V2",
   "metrics": {
-    "company_identified": 114,
-    "dated": 114,
-    "official_source_link": 114,
-    "source_type_present": 114,
-    "city_present": 59,
-    "district_present": 25,
-    "explicit_evidence_present": 101,
+    "company_identified": 116,
+    "dated": 116,
+    "official_source_link": 116,
+    "source_type_present": 116,
+    "city_present": 60,
+    "district_present": 26,
+    "explicit_evidence_present": 103,
     "real_contact_present": 26,
     "verified_outreach_route_present": 26,
-    "fresh_90d": 31,
-    "fresh_180d": 74,
+    "fresh_90d": 23,
+    "fresh_180d": 68,
     "fresh_365d": 113,
-    "research_actionable": 114,
+    "research_actionable": 116,
     "outreach_ready": 26
   },
   "rates": {
@@ -24,16 +24,16 @@
     "dated_rate": 1.0,
     "official_source_link_rate": 1.0,
     "source_type_present_rate": 1.0,
-    "city_present_rate": 0.5175,
-    "district_present_rate": 0.2193,
-    "explicit_evidence_present_rate": 0.886,
-    "real_contact_present_rate": 0.2281,
-    "verified_outreach_route_present_rate": 0.2281,
-    "fresh_90d_rate": 0.2719,
-    "fresh_180d_rate": 0.6491,
-    "fresh_365d_rate": 0.9912,
+    "city_present_rate": 0.5172,
+    "district_present_rate": 0.2241,
+    "explicit_evidence_present_rate": 0.8879,
+    "real_contact_present_rate": 0.2241,
+    "verified_outreach_route_present_rate": 0.2241,
+    "fresh_90d_rate": 0.1983,
+    "fresh_180d_rate": 0.5862,
+    "fresh_365d_rate": 0.9741,
     "research_actionable_rate": 1.0,
-    "outreach_ready_rate": 0.2281
+    "outreach_ready_rate": 0.2241
   },
   "thresholds": {
     "research_actionable_pass": 0.95,
@@ -45,6 +45,20 @@
     "descriptive_contact_text_is_not_ready": true
   },
   "missing_outreach_examples": [
+    {
+      "company": "台灣福雷電子",
+      "date": "2026-12-04",
+      "city": "",
+      "source_type": "投資臺灣三大方案｜自動抓取",
+      "contact": "公司名稱已識別｜公開聯絡資料可再補"
+    },
+    {
+      "company": "鎧暘科技股份有限公司",
+      "date": "2026-11-24",
+      "city": "台南",
+      "source_type": "臺南市經發局｜投資/建廠新聞",
+      "contact": "公司名稱已識別｜可再接公開公司聯絡資料"
+    },
     {
       "company": "同興實業",
       "date": "2026-11-05",
@@ -113,20 +127,6 @@
       "date": "2026-10-01",
       "city": "高雄",
       "source_type": "投資臺灣三大方案",
-      "contact": "公司名稱已識別｜公開聯絡資料可再補"
-    },
-    {
-      "company": "興中環保科技",
-      "date": "2026-10-01",
-      "city": "宜蘭",
-      "source_type": "投資臺灣三大方案",
-      "contact": "公司名稱已識別｜公開聯絡資料可再補"
-    },
-    {
-      "company": "明治科技",
-      "date": "2026-09-24",
-      "city": "新北",
-      "source_type": "投資臺灣三大方案｜自動抓取",
       "contact": "公司名稱已識別｜公開聯絡資料可再補"
     }
   ],
