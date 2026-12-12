@@ -1,334 +1,334 @@
 {
   "schema_version": 1,
   "status": "SHADOW_CLOSE_ONLY",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source_dates": {
-    "上市": "2026-12-10",
-    "上櫃": "2026-12-10"
+    "上市": "2026-12-11",
+    "上櫃": "2026-12-11"
   },
   "source_urls": {
     "上市": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
     "上櫃": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
   },
-  "matched_stocks": 1986,
+  "matched_stocks": 1987,
   "master_stocks": 1992,
-  "ignored_non_master_rows": 13217,
-  "total_ntd": 696133414862,
+  "ignored_non_master_rows": 13158,
+  "total_ntd": 573512587228,
   "industries": [
     {
       "code": "24",
       "name": "半導體業",
-      "ntd": 248712705371,
+      "ntd": 227866300576,
       "stock_count": 207,
-      "twse_ntd": 186663858154,
-      "tpex_ntd": 62048847217,
-      "share_pct": 35.728
+      "twse_ntd": 191497457664,
+      "tpex_ntd": 36368842912,
+      "share_pct": 39.732
     },
     {
       "code": "28",
       "name": "電子零組件業",
-      "ntd": 171451456871,
+      "ntd": 104832764129,
       "stock_count": 207,
-      "twse_ntd": 140582701056,
-      "tpex_ntd": 30868755815,
-      "share_pct": 24.629
-    },
-    {
-      "code": "27",
-      "name": "通信網路業",
-      "ntd": 54428701097,
-      "stock_count": 92,
-      "twse_ntd": 30535108647,
-      "tpex_ntd": 23893592450,
-      "share_pct": 7.819
+      "twse_ntd": 91626894180,
+      "tpex_ntd": 13205869949,
+      "share_pct": 18.279
     },
     {
       "code": "25",
       "name": "電腦及週邊設備業",
-      "ntd": 38930561621,
+      "ntd": 38525518441,
       "stock_count": 111,
-      "twse_ntd": 35155448749,
-      "tpex_ntd": 3775112872,
-      "share_pct": 5.592
+      "twse_ntd": 33944596436,
+      "tpex_ntd": 4580922005,
+      "share_pct": 6.717
+    },
+    {
+      "code": "27",
+      "name": "通信網路業",
+      "ntd": 25855168876,
+      "stock_count": 92,
+      "twse_ntd": 18189923976,
+      "tpex_ntd": 7665244900,
+      "share_pct": 4.508
     },
     {
       "code": "31",
       "name": "其他電子業",
-      "ntd": 34695516962,
+      "ntd": 25138919048,
       "stock_count": 95,
-      "twse_ntd": 26813706919,
-      "tpex_ntd": 7881810043,
-      "share_pct": 4.984
-    },
-    {
-      "code": "26",
-      "name": "光電業",
-      "ntd": 24260305664,
-      "stock_count": 116,
-      "twse_ntd": 20870899967,
-      "tpex_ntd": 3389405697,
-      "share_pct": 3.485
-    },
-    {
-      "code": "03",
-      "name": "塑膠工業",
-      "ntd": 21640509153,
-      "stock_count": 25,
-      "twse_ntd": 21632514788,
-      "tpex_ntd": 7994365,
-      "share_pct": 3.109
-    },
-    {
-      "code": "08",
-      "name": "玻璃陶瓷",
-      "ntd": 15237872138,
-      "stock_count": 5,
-      "twse_ntd": 15237872138,
-      "tpex_ntd": 0,
-      "share_pct": 2.189
-    },
-    {
-      "code": "05",
-      "name": "電機機械",
-      "ntd": 14656798860,
-      "stock_count": 102,
-      "twse_ntd": 13440987716,
-      "tpex_ntd": 1215811144,
-      "share_pct": 2.105
+      "twse_ntd": 21337959790,
+      "tpex_ntd": 3800959258,
+      "share_pct": 4.383
     },
     {
       "code": "17",
       "name": "金融保險",
-      "ntd": 14189262220,
+      "ntd": 22505341778,
       "stock_count": 40,
-      "twse_ntd": 14054434720,
-      "tpex_ntd": 134827500,
-      "share_pct": 2.038
+      "twse_ntd": 22361445867,
+      "tpex_ntd": 143895911,
+      "share_pct": 3.924
+    },
+    {
+      "code": "26",
+      "name": "光電業",
+      "ntd": 18178338364,
+      "stock_count": 116,
+      "twse_ntd": 15481215070,
+      "tpex_ntd": 2697123294,
+      "share_pct": 3.17
     },
     {
       "code": "30",
       "name": "資訊服務業",
-      "ntd": 9887600950,
+      "ntd": 14352703292,
       "stock_count": 47,
-      "twse_ntd": 6450355729,
-      "tpex_ntd": 3437245221,
-      "share_pct": 1.42
-    },
-    {
-      "code": "22",
-      "name": "生技醫療業",
-      "ntd": 9012061709,
-      "stock_count": 160,
-      "twse_ntd": 7669847685,
-      "tpex_ntd": 1342214024,
-      "share_pct": 1.295
+      "twse_ntd": 9491355809,
+      "tpex_ntd": 4861347483,
+      "share_pct": 2.503
     },
     {
       "code": "36",
       "name": "數位雲端",
-      "ntd": 8275710703,
+      "ntd": 13756599599,
       "stock_count": 40,
-      "twse_ntd": 5987498589,
-      "tpex_ntd": 2288212114,
-      "share_pct": 1.189
+      "twse_ntd": 11761062915,
+      "tpex_ntd": 1995536684,
+      "share_pct": 2.399
+    },
+    {
+      "code": "03",
+      "name": "塑膠工業",
+      "ntd": 12153214925,
+      "stock_count": 25,
+      "twse_ntd": 12143677276,
+      "tpex_ntd": 9537649,
+      "share_pct": 2.119
+    },
+    {
+      "code": "08",
+      "name": "玻璃陶瓷",
+      "ntd": 11206580338,
+      "stock_count": 5,
+      "twse_ntd": 11206580338,
+      "tpex_ntd": 0,
+      "share_pct": 1.954
+    },
+    {
+      "code": "05",
+      "name": "電機機械",
+      "ntd": 11135384828,
+      "stock_count": 102,
+      "twse_ntd": 9799304882,
+      "tpex_ntd": 1336079946,
+      "share_pct": 1.942
+    },
+    {
+      "code": "22",
+      "name": "生技醫療業",
+      "ntd": 10576107209,
+      "stock_count": 160,
+      "twse_ntd": 9016627274,
+      "tpex_ntd": 1559479935,
+      "share_pct": 1.844
     },
     {
       "code": "15",
       "name": "航運業",
-      "ntd": 7314699029,
+      "ntd": 8026627001,
       "stock_count": 34,
-      "twse_ntd": 7298406946,
-      "tpex_ntd": 16292083,
-      "share_pct": 1.051
+      "twse_ntd": 8004489131,
+      "tpex_ntd": 22137870,
+      "share_pct": 1.4
     },
     {
       "code": "20",
       "name": "其他",
-      "ntd": 4850837290,
+      "ntd": 6953661953,
       "stock_count": 94,
-      "twse_ntd": 2670005064,
-      "tpex_ntd": 2180832226,
-      "share_pct": 0.697
+      "twse_ntd": 3553045062,
+      "tpex_ntd": 3400616891,
+      "share_pct": 1.212
     },
     {
       "code": "29",
       "name": "電子通路業",
-      "ntd": 3353159749,
+      "ntd": 3240227160,
       "stock_count": 37,
-      "twse_ntd": 3236645578,
-      "tpex_ntd": 116514171,
-      "share_pct": 0.482
+      "twse_ntd": 3113606052,
+      "tpex_ntd": 126621108,
+      "share_pct": 0.565
     },
     {
       "code": "32",
       "name": "文化創意業",
-      "ntd": 2971303389,
+      "ntd": 2293129678,
       "stock_count": 26,
       "twse_ntd": 0,
-      "tpex_ntd": 2971303389,
-      "share_pct": 0.427
-    },
-    {
-      "code": "10",
-      "name": "鋼鐵工業",
-      "ntd": 1826815992,
-      "stock_count": 48,
-      "twse_ntd": 1619046643,
-      "tpex_ntd": 207769349,
-      "share_pct": 0.262
-    },
-    {
-      "code": "04",
-      "name": "紡織纖維",
-      "ntd": 1503927868,
-      "stock_count": 51,
-      "twse_ntd": 1499916689,
-      "tpex_ntd": 4011179,
-      "share_pct": 0.216
-    },
-    {
-      "code": "35",
-      "name": "綠能環保",
-      "ntd": 1340071236,
-      "stock_count": 46,
-      "twse_ntd": 1267883368,
-      "tpex_ntd": 72187868,
-      "share_pct": 0.193
-    },
-    {
-      "code": "21",
-      "name": "化學工業",
-      "ntd": 1289186352,
-      "stock_count": 42,
-      "twse_ntd": 1120458538,
-      "tpex_ntd": 168727814,
-      "share_pct": 0.185
-    },
-    {
-      "code": "14",
-      "name": "建材營造",
-      "ntd": 1169800606,
-      "stock_count": 88,
-      "twse_ntd": 1078568392,
-      "tpex_ntd": 91232214,
-      "share_pct": 0.168
-    },
-    {
-      "code": "02",
-      "name": "食品工業",
-      "ntd": 948768643,
-      "stock_count": 35,
-      "twse_ntd": 931096090,
-      "tpex_ntd": 17672553,
-      "share_pct": 0.136
-    },
-    {
-      "code": "12",
-      "name": "汽車工業",
-      "ntd": 917347818,
-      "stock_count": 44,
-      "twse_ntd": 917347818,
-      "tpex_ntd": 0,
-      "share_pct": 0.132
+      "tpex_ntd": 2293129678,
+      "share_pct": 0.4
     },
     {
       "code": "23",
       "name": "油電燃氣業",
-      "ntd": 697406736,
+      "ntd": 2096007636,
       "stock_count": 12,
-      "twse_ntd": 696320102,
-      "tpex_ntd": 1086634,
-      "share_pct": 0.1
+      "twse_ntd": 2091456741,
+      "tpex_ntd": 4550895,
+      "share_pct": 0.365
     },
     {
-      "code": "37",
-      "name": "運動休閒",
-      "ntd": 576221120,
-      "stock_count": 27,
-      "twse_ntd": 568862638,
-      "tpex_ntd": 7358482,
-      "share_pct": 0.083
+      "code": "10",
+      "name": "鋼鐵工業",
+      "ntd": 2080044944,
+      "stock_count": 48,
+      "twse_ntd": 1710406026,
+      "tpex_ntd": 369638918,
+      "share_pct": 0.363
+    },
+    {
+      "code": "04",
+      "name": "紡織纖維",
+      "ntd": 2071433821,
+      "stock_count": 52,
+      "twse_ntd": 2065404635,
+      "tpex_ntd": 6029186,
+      "share_pct": 0.361
+    },
+    {
+      "code": "21",
+      "name": "化學工業",
+      "ntd": 1770889450,
+      "stock_count": 42,
+      "twse_ntd": 1549550896,
+      "tpex_ntd": 221338554,
+      "share_pct": 0.309
+    },
+    {
+      "code": "14",
+      "name": "建材營造",
+      "ntd": 1290692150,
+      "stock_count": 88,
+      "twse_ntd": 1176551655,
+      "tpex_ntd": 114140495,
+      "share_pct": 0.225
+    },
+    {
+      "code": "02",
+      "name": "食品工業",
+      "ntd": 1175342053,
+      "stock_count": 35,
+      "twse_ntd": 1155967886,
+      "tpex_ntd": 19374167,
+      "share_pct": 0.205
+    },
+    {
+      "code": "35",
+      "name": "綠能環保",
+      "ntd": 1112983968,
+      "stock_count": 46,
+      "twse_ntd": 1017306436,
+      "tpex_ntd": 95677532,
+      "share_pct": 0.194
     },
     {
       "code": "01",
       "name": "水泥工業",
-      "ntd": 455579292,
+      "ntd": 1062912541,
       "stock_count": 7,
-      "twse_ntd": 455579292,
+      "twse_ntd": 1062912541,
       "tpex_ntd": 0,
-      "share_pct": 0.065
+      "share_pct": 0.185
     },
     {
-      "code": "18",
-      "name": "貿易百貨",
-      "ntd": 440065398,
-      "stock_count": 18,
-      "twse_ntd": 440065398,
+      "code": "12",
+      "name": "汽車工業",
+      "ntd": 1050223863,
+      "stock_count": 44,
+      "twse_ntd": 1050223863,
       "tpex_ntd": 0,
-      "share_pct": 0.063
+      "share_pct": 0.183
+    },
+    {
+      "code": "37",
+      "name": "運動休閒",
+      "ntd": 848190842,
+      "stock_count": 27,
+      "twse_ntd": 843363857,
+      "tpex_ntd": 4826985,
+      "share_pct": 0.148
     },
     {
       "code": "06",
       "name": "電器電纜",
-      "ntd": 397850709,
+      "ntd": 776350025,
       "stock_count": 17,
-      "twse_ntd": 331216103,
-      "tpex_ntd": 66634606,
-      "share_pct": 0.057
+      "twse_ntd": 730977739,
+      "tpex_ntd": 45372286,
+      "share_pct": 0.135
+    },
+    {
+      "code": "18",
+      "name": "貿易百貨",
+      "ntd": 549454693,
+      "stock_count": 18,
+      "twse_ntd": 549454693,
+      "tpex_ntd": 0,
+      "share_pct": 0.096
     },
     {
       "code": "38",
       "name": "居家生活",
-      "ntd": 295058669,
+      "ntd": 395321420,
       "stock_count": 37,
-      "twse_ntd": 150565985,
-      "tpex_ntd": 144492684,
-      "share_pct": 0.042
-    },
-    {
-      "code": "16",
-      "name": "觀光餐旅",
-      "ntd": 173179509,
-      "stock_count": 50,
-      "twse_ntd": 131569134,
-      "tpex_ntd": 41610375,
-      "share_pct": 0.025
+      "twse_ntd": 233853047,
+      "tpex_ntd": 161468373,
+      "share_pct": 0.069
     },
     {
       "code": "11",
       "name": "橡膠工業",
-      "ntd": 120759193,
+      "ntd": 264153426,
       "stock_count": 11,
-      "twse_ntd": 120759193,
+      "twse_ntd": 264153426,
       "tpex_ntd": 0,
-      "share_pct": 0.017
+      "share_pct": 0.046
     },
     {
-      "code": "91",
-      "name": "存託憑證／特殊類別",
-      "ntd": 56564502,
-      "stock_count": 4,
-      "twse_ntd": 56564502,
-      "tpex_ntd": 0,
-      "share_pct": 0.008
+      "code": "16",
+      "name": "觀光餐旅",
+      "ntd": 225994086,
+      "stock_count": 50,
+      "twse_ntd": 181990980,
+      "tpex_ntd": 44003106,
+      "share_pct": 0.039
     },
     {
       "code": "09",
       "name": "造紙工業",
-      "ntd": 52935407,
+      "ntd": 84121175,
       "stock_count": 7,
-      "twse_ntd": 52935407,
+      "twse_ntd": 84121175,
       "tpex_ntd": 0,
-      "share_pct": 0.008
+      "share_pct": 0.015
+    },
+    {
+      "code": "91",
+      "name": "存託憑證／特殊類別",
+      "ntd": 58993816,
+      "stock_count": 4,
+      "twse_ntd": 58993816,
+      "tpex_ntd": 0,
+      "share_pct": 0.01
     },
     {
       "code": "33",
       "name": "農業科技",
-      "ntd": 2813036,
+      "ntd": 2890124,
       "stock_count": 4,
       "twse_ntd": 0,
-      "tpex_ntd": 2813036,
-      "share_pct": 0.0
+      "tpex_ntd": 2890124,
+      "share_pct": 0.001
     }
   ],
   "panels": {
@@ -339,143 +339,143 @@
       "groups": [
         {
           "name": "半導體",
-          "ntd": 239222372535,
+          "ntd": 225814601977,
           "stock_count": 206,
           "mapped_count": 206,
-          "market_share_pct": 34.364
+          "market_share_pct": 39.374
         },
         {
           "name": "電子零組件",
-          "ntd": 84680426104,
+          "ntd": 66101966725,
           "stock_count": 187,
           "mapped_count": 190,
-          "market_share_pct": 12.164
-        },
-        {
-          "name": "印刷電路板",
-          "ntd": 78301577381,
-          "stock_count": 12,
-          "mapped_count": 12,
-          "market_share_pct": 11.248
-        },
-        {
-          "name": "通信網路",
-          "ntd": 54428701097,
-          "stock_count": 92,
-          "mapped_count": 92,
-          "market_share_pct": 7.819
+          "market_share_pct": 11.526
         },
         {
           "name": "電腦及週邊設備",
-          "ntd": 38930561621,
+          "ntd": 38525518441,
           "stock_count": 111,
           "mapped_count": 111,
-          "market_share_pct": 5.592
+          "market_share_pct": 6.717
         },
         {
-          "name": "石化及塑橡膠",
-          "ntd": 21761268346,
-          "stock_count": 36,
-          "mapped_count": 36,
-          "market_share_pct": 3.126
+          "name": "印刷電路板",
+          "ntd": 30218313319,
+          "stock_count": 12,
+          "mapped_count": 12,
+          "market_share_pct": 5.269
         },
         {
-          "name": "被動元件",
-          "ntd": 17959786222,
-          "stock_count": 9,
-          "mapped_count": 9,
-          "market_share_pct": 2.58
-        },
-        {
-          "name": "電機機械",
-          "ntd": 14656798860,
-          "stock_count": 102,
-          "mapped_count": 102,
-          "market_share_pct": 2.105
+          "name": "通信網路",
+          "ntd": 25855168876,
+          "stock_count": 92,
+          "mapped_count": 92,
+          "market_share_pct": 4.508
         },
         {
           "name": "金融",
-          "ntd": 14189262220,
+          "ntd": 22505341778,
           "stock_count": 40,
           "mapped_count": 40,
-          "market_share_pct": 2.038
+          "market_share_pct": 3.924
         },
         {
           "name": "軟體服務",
-          "ntd": 9887600950,
+          "ntd": 14352703292,
           "stock_count": 47,
           "mapped_count": 47,
-          "market_share_pct": 1.42
+          "market_share_pct": 2.503
         },
         {
           "name": "雲端運算",
-          "ntd": 8275710703,
+          "ntd": 13756599599,
           "stock_count": 40,
           "mapped_count": 40,
-          "market_share_pct": 1.189
+          "market_share_pct": 2.399
+        },
+        {
+          "name": "石化及塑橡膠",
+          "ntd": 12417368351,
+          "stock_count": 36,
+          "mapped_count": 36,
+          "market_share_pct": 2.165
+        },
+        {
+          "name": "電機機械",
+          "ntd": 11135384828,
+          "stock_count": 102,
+          "mapped_count": 102,
+          "market_share_pct": 1.942
+        },
+        {
+          "name": "被動元件",
+          "ntd": 10564182684,
+          "stock_count": 9,
+          "mapped_count": 9,
+          "market_share_pct": 1.842
         },
         {
           "name": "交通運輸及航運",
-          "ntd": 7314699029,
+          "ntd": 8026627001,
           "stock_count": 34,
           "mapped_count": 34,
-          "market_share_pct": 1.051
-        },
-        {
-          "name": "鋼鐵",
-          "ntd": 1826815992,
-          "stock_count": 48,
-          "mapped_count": 48,
-          "market_share_pct": 0.262
-        },
-        {
-          "name": "紡織",
-          "ntd": 1503927868,
-          "stock_count": 51,
-          "mapped_count": 52,
-          "market_share_pct": 0.216
-        },
-        {
-          "name": "建材營造",
-          "ntd": 1169800606,
-          "stock_count": 88,
-          "mapped_count": 88,
-          "market_share_pct": 0.168
-        },
-        {
-          "name": "食品",
-          "ntd": 948768643,
-          "stock_count": 35,
-          "mapped_count": 35,
-          "market_share_pct": 0.136
-        },
-        {
-          "name": "汽車",
-          "ntd": 917347818,
-          "stock_count": 44,
-          "mapped_count": 44,
-          "market_share_pct": 0.132
+          "market_share_pct": 1.4
         },
         {
           "name": "油電燃氣",
-          "ntd": 697406736,
+          "ntd": 2096007636,
           "stock_count": 12,
           "mapped_count": 12,
-          "market_share_pct": 0.1
+          "market_share_pct": 0.365
+        },
+        {
+          "name": "鋼鐵",
+          "ntd": 2080044944,
+          "stock_count": 48,
+          "mapped_count": 48,
+          "market_share_pct": 0.363
+        },
+        {
+          "name": "紡織",
+          "ntd": 2071433821,
+          "stock_count": 52,
+          "mapped_count": 52,
+          "market_share_pct": 0.361
+        },
+        {
+          "name": "建材營造",
+          "ntd": 1290692150,
+          "stock_count": 88,
+          "mapped_count": 88,
+          "market_share_pct": 0.225
+        },
+        {
+          "name": "食品",
+          "ntd": 1175342053,
+          "stock_count": 35,
+          "mapped_count": 35,
+          "market_share_pct": 0.205
         },
         {
           "name": "水泥",
-          "ntd": 455579292,
+          "ntd": 1062912541,
           "stock_count": 7,
           "mapped_count": 7,
-          "market_share_pct": 0.065
+          "market_share_pct": 0.185
+        },
+        {
+          "name": "汽車",
+          "ntd": 1050223863,
+          "stock_count": 44,
+          "mapped_count": 44,
+          "market_share_pct": 0.183
         },
         {
           "name": "造紙",
-          "ntd": 52935407,
+          "ntd": 84121175,
           "stock_count": 7,
           "mapped_count": 7,
-          "market_share_pct": 0.008
+          "market_share_pct": 0.015
         },
         {
           "name": "再生醫療",
@@ -555,60 +555,60 @@
       "mapping_type": "reviewed_examples_only",
       "groups": [
         {
-          "name": "PCB",
-          "ntd": 78301577381,
-          "stock_count": 12,
-          "mapped_count": 12,
-          "market_share_pct": 11.248
-        },
-        {
           "name": "CoWoS",
-          "ntd": 59964678008,
+          "ntd": 80230835936,
           "stock_count": 1,
           "mapped_count": 1,
-          "market_share_pct": 8.614
+          "market_share_pct": 13.989
+        },
+        {
+          "name": "PCB",
+          "ntd": 30218313319,
+          "stock_count": 12,
+          "mapped_count": 12,
+          "market_share_pct": 5.269
         },
         {
           "name": "玻纖布",
-          "ntd": 44397126578,
+          "ntd": 26455979025,
           "stock_count": 6,
           "mapped_count": 6,
-          "market_share_pct": 6.378
+          "market_share_pct": 4.613
         },
         {
           "name": "高頻高速材料",
-          "ntd": 32176849416,
+          "ntd": 14432169299,
           "stock_count": 5,
           "mapped_count": 5,
-          "market_share_pct": 4.622
+          "market_share_pct": 2.516
         },
         {
           "name": "AI 伺服器",
-          "ntd": 6733692562,
+          "ntd": 7864992492,
           "stock_count": 2,
           "mapped_count": 2,
-          "market_share_pct": 0.967
+          "market_share_pct": 1.371
         },
         {
           "name": "AI PC",
-          "ntd": 1359806014,
+          "ntd": 3425855167,
           "stock_count": 2,
           "mapped_count": 2,
-          "market_share_pct": 0.195
+          "market_share_pct": 0.597
         },
         {
           "name": "AI 儲存",
-          "ntd": 867349059,
+          "ntd": 1079867118,
           "stock_count": 1,
           "mapped_count": 1,
-          "market_share_pct": 0.125
+          "market_share_pct": 0.188
         },
         {
           "name": "記憶體模組",
-          "ntd": 867349059,
+          "ntd": 1079867118,
           "stock_count": 1,
           "mapped_count": 1,
-          "market_share_pct": 0.125
+          "market_share_pct": 0.188
         },
         {
           "name": "AI 客製化晶片",
