@@ -1,7 +1,7 @@
 {
   "version": "DEMAND_PULL_AUDIT_V1",
   "events": 116,
-  "flagged": 8,
+  "flagged": 7,
   "bad_count": 0,
   "bad": [],
   "rows": [
@@ -49,15 +49,6 @@
       "basis": "RESEARCH_VALIDATED_V1",
       "demand_term": "",
       "action_term": ""
-    },
-    {
-      "company": "中國砂輪",
-      "stock_code": "1560",
-      "date": "2026-05-08",
-      "grade": "AUTO",
-      "basis": "AUTO_OFFICIAL_CAUSAL_V1",
-      "demand_term": "市場需求",
-      "action_term": "增設產線"
     },
     {
       "company": "聚和國際",
