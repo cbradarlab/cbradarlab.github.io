@@ -1,22 +1,22 @@
 {
   "version": "OPPORTUNITY_ACTIONABILITY_AUDIT_V1_2_ENRICHED_ROUTE_FIELDS",
-  "generated_at": "2026-12-13T21:40:18+08:00",
-  "events": 116,
+  "generated_at": "2026-12-14T22:35:38+08:00",
+  "events": 117,
   "source_status": "PASS_MULTI_SOURCE_LIVE_REFRESH_V2",
   "metrics": {
-    "company_identified": 116,
-    "dated": 116,
-    "official_source_link": 116,
-    "source_type_present": 116,
-    "city_present": 60,
+    "company_identified": 117,
+    "dated": 117,
+    "official_source_link": 117,
+    "source_type_present": 117,
+    "city_present": 61,
     "district_present": 26,
     "explicit_evidence_present": 103,
     "real_contact_present": 26,
     "verified_outreach_route_present": 26,
-    "fresh_90d": 20,
-    "fresh_180d": 65,
-    "fresh_365d": 112,
-    "research_actionable": 116,
+    "fresh_90d": 21,
+    "fresh_180d": 66,
+    "fresh_365d": 113,
+    "research_actionable": 117,
     "outreach_ready": 26
   },
   "rates": {
@@ -24,16 +24,16 @@
     "dated_rate": 1.0,
     "official_source_link_rate": 1.0,
     "source_type_present_rate": 1.0,
-    "city_present_rate": 0.5172,
-    "district_present_rate": 0.2241,
-    "explicit_evidence_present_rate": 0.8879,
-    "real_contact_present_rate": 0.2241,
-    "verified_outreach_route_present_rate": 0.2241,
-    "fresh_90d_rate": 0.1724,
-    "fresh_180d_rate": 0.5603,
-    "fresh_365d_rate": 0.9655,
+    "city_present_rate": 0.5214,
+    "district_present_rate": 0.2222,
+    "explicit_evidence_present_rate": 0.8803,
+    "real_contact_present_rate": 0.2222,
+    "verified_outreach_route_present_rate": 0.2222,
+    "fresh_90d_rate": 0.1795,
+    "fresh_180d_rate": 0.5641,
+    "fresh_365d_rate": 0.9658,
     "research_actionable_rate": 1.0,
-    "outreach_ready_rate": 0.2241
+    "outreach_ready_rate": 0.2222
   },
   "thresholds": {
     "research_actionable_pass": 0.95,
@@ -45,6 +45,13 @@
     "descriptive_contact_text_is_not_ready": true
   },
   "missing_outreach_examples": [
+    {
+      "company": "中山大學預計投入",
+      "date": "2026-12-14",
+      "city": "高雄",
+      "source_type": "高雄招商網｜產業新聞",
+      "contact": "公司名稱已識別｜可再接公開公司聯絡資料"
+    },
     {
       "company": "台灣福雷電子",
       "date": "2026-12-04",
@@ -121,13 +128,6 @@
       "city": "台中",
       "source_type": "臺中市經發局｜招商新聞",
       "contact": "公司名稱已識別｜可再接公開公司聯絡資料"
-    },
-    {
-      "company": "中鋼鋁業",
-      "date": "2026-10-01",
-      "city": "高雄",
-      "source_type": "投資臺灣三大方案",
-      "contact": "公司名稱已識別｜公開聯絡資料可再補"
     }
   ],
   "verdict": "PASS_RESEARCH_ACTIONABLE__OUTREACH_ENRICHMENT_NEEDED"
