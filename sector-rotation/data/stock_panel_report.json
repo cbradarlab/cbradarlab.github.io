@@ -1,5 +1,5 @@
 {
-  "official_stocks": 1992,
+  "official_stocks": 1993,
   "panel_count": 60,
   "industry_panel_counts": {
     "交通運輸及航運": 34,
@@ -26,7 +26,7 @@
   "review_by_official_industry": {
     "22": 160,
     "26": 116,
-    "31": 95,
+    "31": 96,
     "20": 94,
     "16": 51,
     "35": 46,
@@ -42,7 +42,7 @@
     "91": 4
   },
   "industry_mapped": 1212,
-  "industry_review": 780,
+  "industry_review": 781,
   "concept_mapped": 30,
   "note": "Concepts are not automatically inferred from official industry; incomplete panels are expected."
 }

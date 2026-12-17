@@ -3,10 +3,10 @@
     "TWSE": "https://mopsfin.twse.com.tw/opendata/t187ap03_L.csv",
     "TPEX": "https://mopsfin.twse.com.tw/opendata/t187ap03_O.csv"
   },
-  "generated_at_utc": "2026-12-16T20:23:11.036661+00:00",
-  "stocks": 1992,
+  "generated_at_utc": "2026-12-17T17:17:08.269923+00:00",
+  "stocks": 1993,
   "market_counts": {
-    "TWSE": 1092,
+    "TWSE": 1093,
     "TPEX": 900
   },
   "industry_counts": {
@@ -37,7 +37,7 @@
     "28": 210,
     "29": 38,
     "30": 47,
-    "31": 95,
+    "31": 96,
     "32": 26,
     "33": 4,
     "35": 46,
