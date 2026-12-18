@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T14:10:24+08:00",
+  "updated_at": "2026-12-18T13:39:48+08:00",
   "source_status": "PASS_MULTI_SOURCE_LIVE_REFRESH_V2",
   "latest_source_date": "2026-12-04",
-  "articles_checked": 8,
-  "article_failures": 0,
-  "company_paragraphs_checked": 12,
-  "investment_auto_event_count": 10,
+  "articles_checked": 6,
+  "article_failures": 2,
+  "company_paragraphs_checked": 7,
+  "investment_auto_event_count": 5,
   "buildlic_event_count": 0,
-  "auto_event_count": 6,
+  "auto_event_count": 3,
   "seed_event_count": 11,
   "total_event_count": 117,
   "unique_company_count": 116,
@@ -22,8 +22,8 @@
   "buildlic_raw_rows": 0,
   "buildlic_mode": "SHADOW_DISABLED_IN_DAILY_WORKFLOW",
   "tainan_pages_checked": 2,
-  "tainan_candidate_articles": 8,
-  "tainan_articles_checked": 8,
+  "tainan_candidate_articles": 5,
+  "tainan_articles_checked": 5,
   "tainan_article_failures": 0,
   "tainan_local_new_event_count": 0,
   "tainan_local_preserved_event_count": 3,
@@ -71,7 +71,7 @@
   "company_name_cleanup": "STRICT_REGIONAL_EVENT_TYPE_AND_HEADLINE_V4",
   "official_contact_enrichment": "TWSE_TPEX_EXACT_NAME_V1",
   "official_contact_market_rows": {
-    "TWSE": 1098,
+    "TWSE": 1099,
     "TPEx": 900
   },
   "official_contact_matched_events": 26,
@@ -95,7 +95,7 @@
   "demand_pull_same_project_suppressed_events": 1,
   "demand_pull_pending_listing_date": 0,
   "demand_pull_listing_market_rows": {
-    "TWSE": 1098,
+    "TWSE": 1099,
     "TPEx": 900
   },
   "demand_pull_listing_failures": {}
