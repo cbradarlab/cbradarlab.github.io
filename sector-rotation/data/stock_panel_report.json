@@ -1,9 +1,9 @@
 {
-  "official_stocks": 1993,
+  "official_stocks": 1999,
   "panel_count": 60,
   "industry_panel_counts": {
     "交通運輸及航運": 34,
-    "半導體": 206,
+    "半導體": 208,
     "印刷電路板": 12,
     "建材營造": 88,
     "水泥": 7,
@@ -12,14 +12,14 @@
     "石化及塑橡膠": 36,
     "紡織": 52,
     "被動元件": 9,
-    "軟體服務": 47,
-    "通信網路": 92,
+    "軟體服務": 48,
+    "通信網路": 93,
     "造紙": 7,
     "金融": 40,
     "鋼鐵": 48,
     "雲端運算": 40,
-    "電子零組件": 190,
-    "電機機械": 102,
+    "電子零組件": 191,
+    "電機機械": 103,
     "電腦及週邊設備": 111,
     "食品": 35
   },
@@ -41,7 +41,7 @@
     "33": 4,
     "91": 4
   },
-  "industry_mapped": 1212,
+  "industry_mapped": 1218,
   "industry_review": 781,
   "concept_mapped": 30,
   "note": "Concepts are not automatically inferred from official industry; incomplete panels are expected."
