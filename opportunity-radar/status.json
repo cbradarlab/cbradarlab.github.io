@@ -1,19 +1,21 @@
 {
-  "updated_at": "2026-12-18T13:39:48+08:00",
+  "updated_at": "2026-12-19T13:30:42+08:00",
   "source_status": "PASS_MULTI_SOURCE_LIVE_REFRESH_V2",
   "latest_source_date": "2026-12-04",
-  "articles_checked": 6,
-  "article_failures": 2,
-  "company_paragraphs_checked": 7,
-  "investment_auto_event_count": 5,
+  "articles_checked": 8,
+  "article_failures": 0,
+  "company_paragraphs_checked": 12,
+  "investment_auto_event_count": 10,
   "buildlic_event_count": 0,
-  "auto_event_count": 3,
+  "auto_event_count": 6,
   "seed_event_count": 11,
   "total_event_count": 117,
   "unique_company_count": 116,
   "seo_topic_pages": 5,
   "warnings": [
-    "TAICHUNG_LIST_UNAVAILABLE"
+    "KAOHSIUNG_FAILURES=2",
+    "TAICHUNG_LIST_UNAVAILABLE",
+    "TAOYUAN_RSS_UNAVAILABLE"
   ],
   "data_cost_ntd": 0,
   "ai_api_required": false,
@@ -22,8 +24,8 @@
   "buildlic_raw_rows": 0,
   "buildlic_mode": "SHADOW_DISABLED_IN_DAILY_WORKFLOW",
   "tainan_pages_checked": 2,
-  "tainan_candidate_articles": 5,
-  "tainan_articles_checked": 5,
+  "tainan_candidate_articles": 4,
+  "tainan_articles_checked": 4,
   "tainan_article_failures": 0,
   "tainan_local_new_event_count": 0,
   "tainan_local_preserved_event_count": 3,
@@ -33,10 +35,10 @@
   "taoyuan_mode": "DAILY_RSS_PRIMARY_WITH_VERIFIED_HISTORY_SEED",
   "kaohsiung_pages_checked": 2,
   "kaohsiung_candidate_articles": 6,
-  "kaohsiung_articles_checked": 6,
-  "kaohsiung_article_failures": 0,
+  "kaohsiung_articles_checked": 4,
+  "kaohsiung_article_failures": 2,
   "kaohsiung_title_fallback_count": 0,
-  "kaohsiung_new_event_count": 7,
+  "kaohsiung_new_event_count": 4,
   "taichung_pages_checked": 0,
   "taichung_candidate_articles": 0,
   "taichung_articles_checked": 0,
@@ -44,12 +46,12 @@
   "taichung_title_fallback_count": 0,
   "taichung_new_event_count": 0,
   "taoyuan_pages_checked": 0,
-  "taoyuan_candidate_articles": 2,
-  "taoyuan_articles_checked": 2,
+  "taoyuan_candidate_articles": 0,
+  "taoyuan_articles_checked": 0,
   "taoyuan_article_failures": 0,
   "taoyuan_title_fallback_count": 0,
-  "taoyuan_rss_items": 50,
-  "taoyuan_rss_failures": 0,
+  "taoyuan_rss_items": 0,
+  "taoyuan_rss_failures": 1,
   "taoyuan_verified_seed_count": 1,
   "taoyuan_new_event_count": 0,
   "hsinchu_pages_checked": 0,
@@ -58,7 +60,7 @@
   "hsinchu_article_failures": 0,
   "hsinchu_title_fallback_count": 0,
   "hsinchu_new_event_count": 0,
-  "regional_local_new_event_count": 7,
+  "regional_local_new_event_count": 4,
   "total_auto_event_count": 106,
   "total_manual_event_count": 11,
   "local_event_count": 25,
@@ -71,8 +73,8 @@
   "company_name_cleanup": "STRICT_REGIONAL_EVENT_TYPE_AND_HEADLINE_V4",
   "official_contact_enrichment": "TWSE_TPEX_EXACT_NAME_V1",
   "official_contact_market_rows": {
-    "TWSE": 1099,
-    "TPEx": 900
+    "TWSE": 1102,
+    "TPEx": 903
   },
   "official_contact_matched_events": 26,
   "official_contact_routed_events": 26,
@@ -82,7 +84,7 @@
   },
   "official_contact_sources": {
     "TWSE": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "TPEx": "https://mopsfin.twse.com.tw/opendata/t187ap03_O.csv"
+    "TPEx": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
   },
   "official_contact_failures": {},
   "demand_pull_classifier": "DEMAND_PULL_STRICT_V1_1_SEALED_RESEARCH_CONSISTENCY",
@@ -95,8 +97,8 @@
   "demand_pull_same_project_suppressed_events": 1,
   "demand_pull_pending_listing_date": 0,
   "demand_pull_listing_market_rows": {
-    "TWSE": 1099,
-    "TPEx": 900
+    "TWSE": 1102,
+    "TPEx": 903
   },
   "demand_pull_listing_failures": {}
 }
