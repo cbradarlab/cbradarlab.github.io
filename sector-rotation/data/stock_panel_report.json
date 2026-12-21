@@ -1,5 +1,5 @@
 {
-  "official_stocks": 1999,
+  "official_stocks": 1998,
   "panel_count": 60,
   "industry_panel_counts": {
     "交通運輸及航運": 34,
@@ -13,7 +13,7 @@
     "紡織": 52,
     "被動元件": 9,
     "軟體服務": 48,
-    "通信網路": 93,
+    "通信網路": 92,
     "造紙": 7,
     "金融": 40,
     "鋼鐵": 48,
@@ -41,7 +41,7 @@
     "33": 4,
     "91": 4
   },
-  "industry_mapped": 1218,
+  "industry_mapped": 1217,
   "industry_review": 781,
   "concept_mapped": 30,
   "note": "Concepts are not automatically inferred from official industry; incomplete panels are expected."
