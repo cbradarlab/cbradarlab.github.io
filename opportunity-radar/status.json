@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20T13:21:01+08:00",
+  "updated_at": "2026-12-21T13:56:07+08:00",
   "source_status": "PASS_MULTI_SOURCE_LIVE_REFRESH_V2",
   "latest_source_date": "2026-12-04",
-  "articles_checked": 5,
-  "article_failures": 3,
-  "company_paragraphs_checked": 5,
-  "investment_auto_event_count": 3,
+  "articles_checked": 7,
+  "article_failures": 1,
+  "company_paragraphs_checked": 9,
+  "investment_auto_event_count": 7,
   "buildlic_event_count": 0,
-  "auto_event_count": 1,
+  "auto_event_count": 3,
   "seed_event_count": 11,
   "total_event_count": 117,
   "unique_company_count": 116,
@@ -82,7 +82,7 @@
   },
   "official_contact_sources": {
     "TWSE": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "TPEx": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
+    "TPEx": "https://mopsfin.twse.com.tw/opendata/t187ap03_O.csv"
   },
   "official_contact_failures": {},
   "demand_pull_classifier": "DEMAND_PULL_STRICT_V1_1_SEALED_RESEARCH_CONSISTENCY",
