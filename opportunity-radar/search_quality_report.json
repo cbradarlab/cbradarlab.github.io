@@ -1,7 +1,7 @@
 {
   "version": "SEARCH_QUALITY_AUDIT_V2_PRODUCTION",
   "override_version": "SEARCH_RULE_OVERRIDES_V2_INTENT_SEPARATION",
-  "events": 117,
+  "events": 118,
   "queries": 60,
   "zero_result_count": 1,
   "zero_result_rate": 0.0167,
@@ -9,8 +9,8 @@
     "射出機"
   ],
   "median_result_count": 27.0,
-  "mean_result_count": 28.1,
-  "max_result_count": 82,
+  "mean_result_count": 28.12,
+  "max_result_count": 83,
   "broad_over_60pct_count": 1,
   "broad_over_60pct_queries": [
     "太陽能"
@@ -146,8 +146,8 @@
       "B": 24,
       "C": 3,
       "total": 27,
-      "match_rate": 0.2308,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2288,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "工業地坪",
@@ -158,8 +158,8 @@
       "B": 24,
       "C": 3,
       "total": 27,
-      "match_rate": 0.2308,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2288,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "配電盤",
@@ -170,8 +170,8 @@
       "B": 24,
       "C": 9,
       "total": 33,
-      "match_rate": 0.2821,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2797,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "UPS",
@@ -182,8 +182,8 @@
       "B": 24,
       "C": 9,
       "total": 33,
-      "match_rate": 0.2821,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2797,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "堆高機",
@@ -194,8 +194,8 @@
       "B": 14,
       "C": 0,
       "total": 14,
-      "match_rate": 0.1197,
-      "high_confidence_rate": 0.1197
+      "match_rate": 0.1186,
+      "high_confidence_rate": 0.1186
     },
     {
       "query": "冷凍庫",
@@ -206,8 +206,8 @@
       "B": 1,
       "C": 7,
       "total": 9,
-      "match_rate": 0.0769,
-      "high_confidence_rate": 0.0171
+      "match_rate": 0.0763,
+      "high_confidence_rate": 0.0169
     },
     {
       "query": "門禁",
@@ -218,8 +218,8 @@
       "B": 24,
       "C": 3,
       "total": 27,
-      "match_rate": 0.2308,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2288,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "監視器",
@@ -230,8 +230,8 @@
       "B": 24,
       "C": 3,
       "total": 27,
-      "match_rate": 0.2308,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2288,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "弱電",
@@ -242,8 +242,8 @@
       "B": 25,
       "C": 3,
       "total": 28,
-      "match_rate": 0.2393,
-      "high_confidence_rate": 0.2137
+      "match_rate": 0.2373,
+      "high_confidence_rate": 0.2119
     },
     {
       "query": "ERP",
@@ -254,8 +254,8 @@
       "B": 33,
       "C": 4,
       "total": 37,
-      "match_rate": 0.3162,
-      "high_confidence_rate": 0.2821
+      "match_rate": 0.3136,
+      "high_confidence_rate": 0.2797
     },
     {
       "query": "MES",
@@ -266,8 +266,8 @@
       "B": 26,
       "C": 4,
       "total": 37,
-      "match_rate": 0.3162,
-      "high_confidence_rate": 0.2821
+      "match_rate": 0.3136,
+      "high_confidence_rate": 0.2797
     },
     {
       "query": "WMS",
@@ -278,8 +278,8 @@
       "B": 13,
       "C": 5,
       "total": 18,
-      "match_rate": 0.1538,
-      "high_confidence_rate": 0.1111
+      "match_rate": 0.1525,
+      "high_confidence_rate": 0.1102
     },
     {
       "query": "AOI",
@@ -290,8 +290,8 @@
       "B": 21,
       "C": 23,
       "total": 56,
-      "match_rate": 0.4786,
-      "high_confidence_rate": 0.2821
+      "match_rate": 0.4746,
+      "high_confidence_rate": 0.2797
     },
     {
       "query": "機器手臂",
@@ -302,8 +302,8 @@
       "B": 52,
       "C": 11,
       "total": 68,
-      "match_rate": 0.5812,
-      "high_confidence_rate": 0.4872
+      "match_rate": 0.5763,
+      "high_confidence_rate": 0.4831
     },
     {
       "query": "空壓機",
@@ -314,8 +314,8 @@
       "B": 34,
       "C": 7,
       "total": 44,
-      "match_rate": 0.3761,
-      "high_confidence_rate": 0.3162
+      "match_rate": 0.3729,
+      "high_confidence_rate": 0.3136
     },
     {
       "query": "冰水主機",
@@ -326,8 +326,8 @@
       "B": 39,
       "C": 6,
       "total": 54,
-      "match_rate": 0.4615,
-      "high_confidence_rate": 0.4103
+      "match_rate": 0.4576,
+      "high_confidence_rate": 0.4068
     },
     {
       "query": "廢水處理",
@@ -338,8 +338,8 @@
       "B": 19,
       "C": 4,
       "total": 25,
-      "match_rate": 0.2137,
-      "high_confidence_rate": 0.1795
+      "match_rate": 0.2119,
+      "high_confidence_rate": 0.178
     },
     {
       "query": "純水",
@@ -350,8 +350,8 @@
       "B": 27,
       "C": 9,
       "total": 40,
-      "match_rate": 0.3419,
-      "high_confidence_rate": 0.265
+      "match_rate": 0.339,
+      "high_confidence_rate": 0.2627
     },
     {
       "query": "CNC刀具",
@@ -362,8 +362,8 @@
       "B": 11,
       "C": 0,
       "total": 11,
-      "match_rate": 0.094,
-      "high_confidence_rate": 0.094
+      "match_rate": 0.0932,
+      "high_confidence_rate": 0.0932
     },
     {
       "query": "治具",
@@ -374,8 +374,8 @@
       "B": 13,
       "C": 25,
       "total": 38,
-      "match_rate": 0.3248,
-      "high_confidence_rate": 0.1111
+      "match_rate": 0.322,
+      "high_confidence_rate": 0.1102
     },
     {
       "query": "量測儀器",
@@ -386,8 +386,8 @@
       "B": 22,
       "C": 1,
       "total": 23,
-      "match_rate": 0.1966,
-      "high_confidence_rate": 0.188
+      "match_rate": 0.1949,
+      "high_confidence_rate": 0.1864
     },
     {
       "query": "包裝機",
@@ -398,8 +398,8 @@
       "B": 9,
       "C": 1,
       "total": 10,
-      "match_rate": 0.0855,
-      "high_confidence_rate": 0.0769
+      "match_rate": 0.0847,
+      "high_confidence_rate": 0.0763
     },
     {
       "query": "保全",
@@ -410,8 +410,8 @@
       "B": 4,
       "C": 0,
       "total": 4,
-      "match_rate": 0.0342,
-      "high_confidence_rate": 0.0342
+      "match_rate": 0.0339,
+      "high_confidence_rate": 0.0339
     },
     {
       "query": "清潔",
@@ -422,8 +422,8 @@
       "B": 4,
       "C": 0,
       "total": 4,
-      "match_rate": 0.0342,
-      "high_confidence_rate": 0.0342
+      "match_rate": 0.0339,
+      "high_confidence_rate": 0.0339
     },
     {
       "query": "人力派遣",
@@ -434,7 +434,7 @@
       "B": 0,
       "C": 4,
       "total": 4,
-      "match_rate": 0.0342,
+      "match_rate": 0.0339,
       "high_confidence_rate": 0.0
     },
     {
@@ -446,8 +446,8 @@
       "B": 4,
       "C": 0,
       "total": 4,
-      "match_rate": 0.0342,
-      "high_confidence_rate": 0.0342
+      "match_rate": 0.0339,
+      "high_confidence_rate": 0.0339
     },
     {
       "query": "消防設備",
@@ -458,8 +458,8 @@
       "B": 24,
       "C": 3,
       "total": 27,
-      "match_rate": 0.2308,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2288,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "高低壓配電",
@@ -470,8 +470,8 @@
       "B": 24,
       "C": 9,
       "total": 33,
-      "match_rate": 0.2821,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2797,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "發電機",
@@ -482,8 +482,8 @@
       "B": 24,
       "C": 9,
       "total": 33,
-      "match_rate": 0.2821,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2797,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "冷卻水塔",
@@ -494,8 +494,8 @@
       "B": 34,
       "C": 7,
       "total": 41,
-      "match_rate": 0.3504,
-      "high_confidence_rate": 0.2906
+      "match_rate": 0.3475,
+      "high_confidence_rate": 0.2881
     },
     {
       "query": "集塵設備",
@@ -506,8 +506,8 @@
       "B": 24,
       "C": 2,
       "total": 26,
-      "match_rate": 0.2222,
-      "high_confidence_rate": 0.2051
+      "match_rate": 0.2203,
+      "high_confidence_rate": 0.2034
     },
     {
       "query": "特氣系統",
@@ -518,8 +518,8 @@
       "B": 27,
       "C": 11,
       "total": 38,
-      "match_rate": 0.3248,
-      "high_confidence_rate": 0.2308
+      "match_rate": 0.322,
+      "high_confidence_rate": 0.2288
     },
     {
       "query": "無塵室",
@@ -530,8 +530,8 @@
       "B": 26,
       "C": 9,
       "total": 38,
-      "match_rate": 0.3248,
-      "high_confidence_rate": 0.2479
+      "match_rate": 0.322,
+      "high_confidence_rate": 0.2458
     },
     {
       "query": "機械手臂",
@@ -542,8 +542,8 @@
       "B": 52,
       "C": 11,
       "total": 68,
-      "match_rate": 0.5812,
-      "high_confidence_rate": 0.4872
+      "match_rate": 0.5763,
+      "high_confidence_rate": 0.4831
     },
     {
       "query": "PLC",
@@ -554,8 +554,8 @@
       "B": 50,
       "C": 12,
       "total": 66,
-      "match_rate": 0.5641,
-      "high_confidence_rate": 0.4615
+      "match_rate": 0.5593,
+      "high_confidence_rate": 0.4576
     },
     {
       "query": "SCADA",
@@ -566,8 +566,8 @@
       "B": 18,
       "C": 21,
       "total": 39,
-      "match_rate": 0.3333,
-      "high_confidence_rate": 0.1538
+      "match_rate": 0.3305,
+      "high_confidence_rate": 0.1525
     },
     {
       "query": "機器視覺",
@@ -578,8 +578,8 @@
       "B": 21,
       "C": 23,
       "total": 56,
-      "match_rate": 0.4786,
-      "high_confidence_rate": 0.2821
+      "match_rate": 0.4746,
+      "high_confidence_rate": 0.2797
     },
     {
       "query": "AGV",
@@ -590,8 +590,8 @@
       "B": 14,
       "C": 0,
       "total": 14,
-      "match_rate": 0.1197,
-      "high_confidence_rate": 0.1197
+      "match_rate": 0.1186,
+      "high_confidence_rate": 0.1186
     },
     {
       "query": "AMR",
@@ -602,8 +602,8 @@
       "B": 14,
       "C": 0,
       "total": 14,
-      "match_rate": 0.1197,
-      "high_confidence_rate": 0.1197
+      "match_rate": 0.1186,
+      "high_confidence_rate": 0.1186
     },
     {
       "query": "自動倉儲",
@@ -614,8 +614,8 @@
       "B": 2,
       "C": 0,
       "total": 14,
-      "match_rate": 0.1197,
-      "high_confidence_rate": 0.1197
+      "match_rate": 0.1186,
+      "high_confidence_rate": 0.1186
     },
     {
       "query": "QMS",
@@ -626,8 +626,8 @@
       "B": 13,
       "C": 18,
       "total": 31,
-      "match_rate": 0.265,
-      "high_confidence_rate": 0.1111
+      "match_rate": 0.2627,
+      "high_confidence_rate": 0.1102
     },
     {
       "query": "CMMS",
@@ -638,8 +638,8 @@
       "B": 15,
       "C": 5,
       "total": 20,
-      "match_rate": 0.1709,
-      "high_confidence_rate": 0.1282
+      "match_rate": 0.1695,
+      "high_confidence_rate": 0.1271
     },
     {
       "query": "APS",
@@ -650,8 +650,8 @@
       "B": 7,
       "C": 0,
       "total": 7,
-      "match_rate": 0.0598,
-      "high_confidence_rate": 0.0598
+      "match_rate": 0.0593,
+      "high_confidence_rate": 0.0593
     },
     {
       "query": "資安",
@@ -662,20 +662,20 @@
       "B": 26,
       "C": 3,
       "total": 29,
-      "match_rate": 0.2479,
-      "high_confidence_rate": 0.2222
+      "match_rate": 0.2458,
+      "high_confidence_rate": 0.2203
     },
     {
       "query": "太陽能",
       "family": "energy_esg",
       "intent": "solar",
       "profile": "energy_project",
-      "A": 66,
+      "A": 67,
       "B": 16,
       "C": 0,
-      "total": 82,
-      "match_rate": 0.7009,
-      "high_confidence_rate": 0.7009
+      "total": 83,
+      "match_rate": 0.7034,
+      "high_confidence_rate": 0.7034
     },
     {
       "query": "儲能",
@@ -686,8 +686,8 @@
       "B": 0,
       "C": 7,
       "total": 11,
-      "match_rate": 0.094,
-      "high_confidence_rate": 0.0342
+      "match_rate": 0.0932,
+      "high_confidence_rate": 0.0339
     },
     {
       "query": "能源管理",
@@ -698,8 +698,8 @@
       "B": 4,
       "C": 0,
       "total": 29,
-      "match_rate": 0.2479,
-      "high_confidence_rate": 0.2479
+      "match_rate": 0.2458,
+      "high_confidence_rate": 0.2458
     },
     {
       "query": "CNC",
@@ -710,8 +710,8 @@
       "B": 11,
       "C": 0,
       "total": 11,
-      "match_rate": 0.094,
-      "high_confidence_rate": 0.094
+      "match_rate": 0.0932,
+      "high_confidence_rate": 0.0932
     },
     {
       "query": "雷射切割機",
@@ -722,8 +722,8 @@
       "B": 11,
       "C": 0,
       "total": 11,
-      "match_rate": 0.094,
-      "high_confidence_rate": 0.094
+      "match_rate": 0.0932,
+      "high_confidence_rate": 0.0932
     },
     {
       "query": "射出機",
@@ -746,8 +746,8 @@
       "B": 22,
       "C": 1,
       "total": 23,
-      "match_rate": 0.1966,
-      "high_confidence_rate": 0.188
+      "match_rate": 0.1949,
+      "high_confidence_rate": 0.1864
     },
     {
       "query": "馬達",
@@ -758,8 +758,8 @@
       "B": 45,
       "C": 0,
       "total": 45,
-      "match_rate": 0.3846,
-      "high_confidence_rate": 0.3846
+      "match_rate": 0.3814,
+      "high_confidence_rate": 0.3814
     },
     {
       "query": "軸承",
@@ -770,8 +770,8 @@
       "B": 45,
       "C": 0,
       "total": 45,
-      "match_rate": 0.3846,
-      "high_confidence_rate": 0.3846
+      "match_rate": 0.3814,
+      "high_confidence_rate": 0.3814
     },
     {
       "query": "氣動元件",
@@ -782,8 +782,8 @@
       "B": 45,
       "C": 0,
       "total": 45,
-      "match_rate": 0.3846,
-      "high_confidence_rate": 0.3846
+      "match_rate": 0.3814,
+      "high_confidence_rate": 0.3814
     },
     {
       "query": "工業閥門",
@@ -794,8 +794,8 @@
       "B": 45,
       "C": 0,
       "total": 45,
-      "match_rate": 0.3846,
-      "high_confidence_rate": 0.3846
+      "match_rate": 0.3814,
+      "high_confidence_rate": 0.3814
     },
     {
       "query": "安全鞋",
@@ -806,8 +806,8 @@
       "B": 4,
       "C": 0,
       "total": 4,
-      "match_rate": 0.0342,
-      "high_confidence_rate": 0.0342
+      "match_rate": 0.0339,
+      "high_confidence_rate": 0.0339
     },
     {
       "query": "職安訓練",
@@ -818,7 +818,7 @@
       "B": 0,
       "C": 19,
       "total": 19,
-      "match_rate": 0.1624,
+      "match_rate": 0.161,
       "high_confidence_rate": 0.0
     },
     {
@@ -842,8 +842,8 @@
       "B": 9,
       "C": 1,
       "total": 10,
-      "match_rate": 0.0855,
-      "high_confidence_rate": 0.0769
+      "match_rate": 0.0847,
+      "high_confidence_rate": 0.0763
     },
     {
       "query": "冷藏庫",
@@ -854,8 +854,8 @@
       "B": 1,
       "C": 7,
       "total": 9,
-      "match_rate": 0.0769,
-      "high_confidence_rate": 0.0171
+      "match_rate": 0.0763,
+      "high_confidence_rate": 0.0169
     }
   ],
   "checks": {
