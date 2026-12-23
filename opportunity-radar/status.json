@@ -1,20 +1,19 @@
 {
-  "updated_at": "2026-12-22T14:54:42+08:00",
+  "updated_at": "2026-12-23T14:18:19+08:00",
   "source_status": "PASS_MULTI_SOURCE_LIVE_REFRESH_V2",
   "latest_source_date": "2026-12-18",
-  "articles_checked": 8,
-  "article_failures": 0,
-  "company_paragraphs_checked": 11,
-  "investment_auto_event_count": 9,
+  "articles_checked": 4,
+  "article_failures": 4,
+  "company_paragraphs_checked": 6,
+  "investment_auto_event_count": 4,
   "buildlic_event_count": 0,
-  "auto_event_count": 7,
+  "auto_event_count": 4,
   "seed_event_count": 11,
   "total_event_count": 118,
   "unique_company_count": 117,
   "seo_topic_pages": 5,
   "warnings": [
-    "TAICHUNG_LIST_UNAVAILABLE",
-    "TAOYUAN_RSS_UNAVAILABLE"
+    "TAICHUNG_LIST_UNAVAILABLE"
   ],
   "data_cost_ntd": 0,
   "ai_api_required": false,
@@ -45,12 +44,12 @@
   "taichung_title_fallback_count": 0,
   "taichung_new_event_count": 0,
   "taoyuan_pages_checked": 0,
-  "taoyuan_candidate_articles": 0,
-  "taoyuan_articles_checked": 0,
+  "taoyuan_candidate_articles": 1,
+  "taoyuan_articles_checked": 1,
   "taoyuan_article_failures": 0,
   "taoyuan_title_fallback_count": 0,
-  "taoyuan_rss_items": 0,
-  "taoyuan_rss_failures": 1,
+  "taoyuan_rss_items": 50,
+  "taoyuan_rss_failures": 0,
   "taoyuan_verified_seed_count": 1,
   "taoyuan_new_event_count": 0,
   "hsinchu_pages_checked": 0,
@@ -83,7 +82,7 @@
   },
   "official_contact_sources": {
     "TWSE": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "TPEx": "https://mopsfin.twse.com.tw/opendata/t187ap03_O.csv"
+    "TPEx": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
   },
   "official_contact_failures": {},
   "demand_pull_classifier": "DEMAND_PULL_STRICT_V1_1_SEALED_RESEARCH_CONSISTENCY",
