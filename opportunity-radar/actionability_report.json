@@ -1,6 +1,6 @@
 {
   "version": "OPPORTUNITY_ACTIONABILITY_AUDIT_V1_2_ENRICHED_ROUTE_FIELDS",
-  "generated_at": "2026-12-23T14:21:42+08:00",
+  "generated_at": "2026-12-24T14:27:23+08:00",
   "events": 118,
   "source_status": "PASS_MULTI_SOURCE_LIVE_REFRESH_V2",
   "metrics": {
@@ -13,8 +13,8 @@
     "explicit_evidence_present": 104,
     "real_contact_present": 27,
     "verified_outreach_route_present": 27,
-    "fresh_90d": 21,
-    "fresh_180d": 65,
+    "fresh_90d": 19,
+    "fresh_180d": 63,
     "fresh_365d": 112,
     "research_actionable": 118,
     "outreach_ready": 27
@@ -29,8 +29,8 @@
     "explicit_evidence_present_rate": 0.8814,
     "real_contact_present_rate": 0.2288,
     "verified_outreach_route_present_rate": 0.2288,
-    "fresh_90d_rate": 0.178,
-    "fresh_180d_rate": 0.5508,
+    "fresh_90d_rate": 0.161,
+    "fresh_180d_rate": 0.5339,
     "fresh_365d_rate": 0.9492,
     "research_actionable_rate": 1.0,
     "outreach_ready_rate": 0.2288
