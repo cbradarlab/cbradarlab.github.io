@@ -1040,7 +1040,7 @@
 6862,三集瑞-KY,TWSE,industry_chain,電子零組件,official_industry:28,official_mapping
 6863,永道-KY,TWSE,industry_chain,通信網路,official_industry:27,official_mapping
 6865,偉康科技,TPEX,industry_chain,雲端運算,official_industry:36,official_mapping
-6870,騰雲,TPEX,industry_chain,雲端運算,official_industry:36,official_mapping
+6870,騰雲*,TPEX,industry_chain,雲端運算,official_industry:36,official_mapping
 6874,倍力,TPEX,industry_chain,軟體服務,official_industry:30,official_mapping
 6884,海柏特,TPEX,industry_chain,軟體服務,official_industry:30,official_mapping
 6895,宏碩系統,TPEX,industry_chain,半導體,official_industry:24,official_mapping
