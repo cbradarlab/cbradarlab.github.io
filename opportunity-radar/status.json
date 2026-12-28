@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T14:16:06+08:00",
+  "updated_at": "2026-12-28T14:58:48+08:00",
   "source_status": "PASS_MULTI_SOURCE_LIVE_REFRESH_V2",
   "latest_source_date": "2026-12-18",
-  "articles_checked": 7,
-  "article_failures": 1,
-  "company_paragraphs_checked": 10,
+  "articles_checked": 8,
+  "article_failures": 0,
+  "company_paragraphs_checked": 11,
   "investment_auto_event_count": 9,
   "buildlic_event_count": 0,
   "auto_event_count": 7,
@@ -22,8 +22,8 @@
   "buildlic_raw_rows": 0,
   "buildlic_mode": "SHADOW_DISABLED_IN_DAILY_WORKFLOW",
   "tainan_pages_checked": 2,
-  "tainan_candidate_articles": 4,
-  "tainan_articles_checked": 4,
+  "tainan_candidate_articles": 3,
+  "tainan_articles_checked": 3,
   "tainan_article_failures": 0,
   "tainan_local_new_event_count": 0,
   "tainan_local_preserved_event_count": 3,
@@ -82,7 +82,7 @@
   },
   "official_contact_sources": {
     "TWSE": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
-    "TPEx": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O"
+    "TPEx": "https://mopsfin.twse.com.tw/opendata/t187ap03_O.csv"
   },
   "official_contact_failures": {},
   "demand_pull_classifier": "DEMAND_PULL_STRICT_V1_1_SEALED_RESEARCH_CONSISTENCY",
