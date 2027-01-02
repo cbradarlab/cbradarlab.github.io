@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T15:17:46+08:00",
+  "updated_at": "2027-01-02T14:48:47+08:00",
   "source_status": "PASS_MULTI_SOURCE_LIVE_REFRESH_V2",
   "latest_source_date": "2026-12-31",
-  "articles_checked": 7,
-  "article_failures": 1,
+  "articles_checked": 6,
+  "article_failures": 2,
   "company_paragraphs_checked": 9,
   "investment_auto_event_count": 7,
   "buildlic_event_count": 0,
